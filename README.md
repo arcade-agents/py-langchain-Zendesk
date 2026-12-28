@@ -152,6 +152,8 @@ The following tools require human confirmation before execution:
 
 - `Zendesk_AddTicketComment`
 - `Zendesk_MarkTicketSolved`
+- `Zendesk_CreateTicketComment`
+- `Zendesk_ResolveTicket`
 
 
 ## Getting Started

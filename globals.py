@@ -157,7 +157,7 @@ Final Answer:
 
 Use this prompt as the agent's instruction set and format guide. Follow the ReAct pattern strictly and only call tools when needed, returning clear, concise final answers with links to Zendesk tickets when applicable.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['Zendesk_AddTicketComment', 'Zendesk_MarkTicketSolved']
+ENFORCE_HUMAN_CONFIRMATION = ['Zendesk_AddTicketComment', 'Zendesk_MarkTicketSolved', 'Zendesk_CreateTicketComment', 'Zendesk_ResolveTicket']
 
 TYPE_MAPPING = {
     "string": str,
